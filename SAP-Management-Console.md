@@ -28,10 +28,6 @@ http://SAP01D:50113/sapmc/sapmc.html?SID=NPL&NR=01&HOST=SAP01D
 # Running the Applet
 1. Create a new IntelliJ Project
 1. Add a run configuration
-1.1. Point the url to your SAP instance: http://[HOST]:5[II]13  [Link](http://SAP01D:50113)
+1.1. Point the url to your SAP instance: http://[HOST]:5[II]13  [Link](http://SAP01D:50113). <br/><img src="res/img/run-applet-intellij.png" height="100" align="top" />
 1. Run the new configuration
 1. Login using `npladm` and it's linux account password  ...
-
-<img src="res/img/run-applet-intellij.png" height="200" />
-
-![IntelliJ run configuration](res/img/run-applet-intellij.png)
